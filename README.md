@@ -119,15 +119,6 @@ Desarrollador freelance con **más de 5 años de experiencia** en diseño, const
 
 ---
 
-## 📊 Actividad en GitHub
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=eduartedev&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduartedev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
----
-
 ## 📬 Contacto
 
 ¿Tienes un proyecto o necesitas apoyo en un sistema existente?
