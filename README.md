@@ -115,7 +115,7 @@ Desarrollador freelance con **más de 5 años de experiencia** en diseño, const
 
 **Enfoque habitual:** Laravel/PHP, APIs REST, CMS a medida, arquitectura hexagonal, SOLID, despliegue en AWS y Azure.
 
-**Formación:** Ingeniería en Sistemas Computacionales — ITSLP (2019) · Español (nativo) · Inglés (B2)
+**Formación:** Ingeniería en Sistemas Computacionales — ITSLP (2019) · Español (nativo) · Inglés (A2)
 
 ---
 
